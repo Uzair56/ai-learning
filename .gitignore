@@ -1,0 +1,25 @@
+# Environment and secrets
+.venv/
+venv/
+.env
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data and models (large files)
+data/
+*.csv
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
