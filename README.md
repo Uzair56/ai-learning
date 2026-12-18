@@ -12,8 +12,9 @@ Build applied AI skills (ML, deep learning, LLMs, RAG) and a portfolio project: 
   - Cleaned data: filled missing values, encoded text columns
   - Logistic regression: 80% train, 81% test accuracy
   - Decision tree: showed overfitting
-- [ ] Metrics: precision, recall, F1
-- [ ] Model comparison and tuning
-- [ ] PyTorch basics
+- [x] Metrics: precision, recall, F1
+- [x] Model comparison and tuning
+- [x] PyTorch basics
+- [x] Fashion-MNIST neural network: 87% test accuracy. 
 
 ## Setup
